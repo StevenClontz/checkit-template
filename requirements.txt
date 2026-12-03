@@ -1,1 +1,1 @@
-checkit-dashboard == 0.2.9
+checkit-dashboard == 0.2.10
